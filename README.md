@@ -73,13 +73,16 @@ analysis finished           3.0 s, "8 interesting moments"
 clip generated              blob:… duration=36.2s
 network fetches during analysis 0
 offline boot                OFFLINE READY | 29.5 MB cached
+offline flow                re-analyze (previous result offered)
+offline analysis            3.4 s, "8 interesting moments"
 cross-origin requests       0
 PWA CHECK PASSED
 ```
 
 That is the acceptance criterion in `docs/pwa-test-plan.md`, automated: prepare
 offline → analyse a real M4A → open an event → generate a clip locally → boot with
-the network disabled → zero cross-origin traffic.
+the network disabled → analyse again with the network still disabled → zero
+cross-origin traffic.
 
 ## Try it without an iPhone
 

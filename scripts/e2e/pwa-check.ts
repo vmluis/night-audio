@@ -179,6 +179,34 @@ async function main(): Promise<void> {
       failures.push("offline boot did not report offline-ready");
     }
     await page.screenshot({ path: "docs/screenshots/e2e-offline.png" });
+
+    // --- 5. analyse again with the network still off ------------------------
+    const offlineInput = (await page.$("input[type=file]")) as ElementHandle<HTMLInputElement> | null;
+    if (!offlineInput) throw new Error("file input missing after offline boot");
+    const offlineStart = Date.now();
+    await offlineInput.uploadFile(file);
+    // The app remembers the previous analysis of the same file and offers to
+    // reopen it; choose "Analyze again" so this run exercises a real offline scan.
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    const choseAgain = await page.evaluate(() => {
+      const button = Array.from(document.querySelectorAll("button")).find((element) =>
+        /analyze again/i.test(element.textContent ?? ""),
+      );
+      button?.click();
+      return Boolean(button);
+    });
+    log("offline flow", choseAgain ? "re-analyze (previous result offered)" : "straight to analysis");
+    await page.waitForFunction(() => document.querySelector(".screen--results") !== null, {
+      timeout: 15 * 60_000,
+      polling: 500,
+    });
+    const offlineElapsed = (Date.now() - offlineStart) / 1000;
+    const offlineTitle = await page.evaluate(
+      () => document.querySelector(".results__title")?.textContent?.replace(/\s+/g, " ").trim() ?? "",
+    );
+    log("offline analysis", `${offlineElapsed.toFixed(1)} s, "${offlineTitle}"`);
+    if (offlineElapsed > 120) failures.push(`offline analysis took ${offlineElapsed.toFixed(1)} s`);
+    await page.screenshot({ path: "docs/screenshots/e2e-offline-results.png" });
     await page.setOfflineMode(false);
 
     log("cross-origin requests", `${crossOrigin.length}`);

@@ -29,6 +29,14 @@ does not register it. Serve the production build with `npm run preview`
 - Old `snorec-shell-*` caches are deleted on activate; the versioned asset cache is
   kept, so a model upgrade cannot serve a mixed old/new asset set.
 
+### An automated version of steps 1–12 already runs
+
+`npm run build && npm run test:pwa -- test-audio/synthetic-1h.m4a` drives the
+production build in headless Chrome and asserts: offline prepared (6 assets,
+22 shell entries, SW controlling), analysis of a real M4A, a locally generated
+clip, a reload with the network off, **a second full analysis while still
+offline**, and zero cross-origin or network fetches during analysis.
+
 ## 2. Manual offline acceptance test (the product's success criterion)
 
 Do this on the target device, and repeat once on desktop Chrome for a fast signal.
