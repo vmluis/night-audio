@@ -1,0 +1,94 @@
+{
+  "format": "snorec-synthetic-truth@1",
+  "scenario": "night-3h",
+  "profile": "mixed",
+  "seed": 94420995,
+  "sampleRate": 16000,
+  "channels": 1,
+  "durationSec": 10800,
+  "audioFile": "synthetic-3h.wav",
+  "counts": {
+    "total": 11,
+    "detect": 6,
+    "ignore": 5
+  },
+  "events": [
+    {
+      "type": "abnormal_snoring",
+      "start": 1001.872,
+      "end": 1043.337,
+      "kind": "snore",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 1094.669,
+      "end": 1094.681,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 2251.862,
+      "end": 2255.553,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 3685.976,
+      "end": 3686.026,
+      "kind": "glitch",
+      "expected": "ignore"
+    },
+    {
+      "type": "loud_noise",
+      "start": 3833.578,
+      "end": 3834.144,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 4256.777,
+      "end": 4256.789,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "other",
+      "start": 5559.459,
+      "end": 5559.509,
+      "kind": "glitch",
+      "expected": "ignore"
+    },
+    {
+      "type": "cough",
+      "start": 6661.126,
+      "end": 6661.847,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 6872.505,
+      "end": 6872.517,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "other",
+      "start": 8131.293,
+      "end": 8133.732,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 9484.849,
+      "end": 9518.396,
+      "kind": "snore",
+      "expected": "detect"
+    }
+  ]
+}

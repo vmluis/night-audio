@@ -1,0 +1,169 @@
+{
+  "file": "test-audio/synthetic-6h.wav",
+  "container": "wav",
+  "durationSec": 21600,
+  "sizeBytes": 691200044,
+  "decodeMs": 1947.681292,
+  "externalDecodeMs": 0,
+  "gateMs": 36.58804199999986,
+  "mlMs": 819.8005840000001,
+  "totalMs": 2804.4088330000004,
+  "wallMs": 2804.701667,
+  "candidates": 12,
+  "inferences": 72,
+  "mlAudioSec": 254.04,
+  "discardedFraction": 0.9940324074074074,
+  "noiseFloorDb": -70.375,
+  "enterThresholdDb": -61.375,
+  "eventCount": 12,
+  "modelBytes": 16093603,
+  "runtimeBytes": 14848852,
+  "networkCalls": 0,
+  "peakRssBytes": 271941632,
+  "decodeInfo": {
+    "container": "wav",
+    "codec": "pcm_s16",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationSec": 21600,
+    "sizeBytes": 691200044,
+    "hardwareDecode": false
+  },
+  "options": {
+    "sampleRate": 16000,
+    "frameMs": 20,
+    "noisePercentile": 0.2,
+    "enterDeltaDb": 9,
+    "exitDeltaDb": 5,
+    "minActiveMs": 250,
+    "clickMaxMs": 400,
+    "crestRejectDb": 32,
+    "mergeGapMs": 700,
+    "preContextSec": 5,
+    "postContextSec": 5,
+    "maxCandidateSec": 120,
+    "minCandidateSec": 1,
+    "minConfidence": 0.45,
+    "mlWindowsPerCandidate": 6,
+    "energyOnly": false
+  },
+  "truth": {
+    "scenario": "night-6h",
+    "truthDetect": 12,
+    "truthIgnore": 9,
+    "truePositives": 12,
+    "falseNegatives": 0,
+    "falsePositives": 0,
+    "ignoreHits": 0,
+    "precision": 1,
+    "recall": 1,
+    "categoryAccuracy": 0.4166666666666667,
+    "meanStartErrorSec": 0.15166666666704032
+  },
+  "events": [
+    {
+      "type": "abnormal_snoring",
+      "start": 1506.02,
+      "end": 1555.64,
+      "confidence": 0.485,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 2686.24,
+      "end": 2691.14,
+      "confidence": 0.57,
+      "labels": [
+        {
+          "name": "Speech",
+          "score": 0.4372047185897827
+        }
+      ]
+    },
+    {
+      "type": "loud_noise",
+      "start": 4463.65,
+      "end": 4465.15,
+      "confidence": 0.6,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 6677.91,
+      "end": 6679.41,
+      "confidence": 0.752,
+      "labels": [
+        {
+          "name": "Thunk",
+          "score": 0.15385156869888306
+        },
+        {
+          "name": "Whoosh, swoosh, swish",
+          "score": 0.1278301477432251
+        }
+      ]
+    },
+    {
+      "type": "loud_noise",
+      "start": 7588.06,
+      "end": 7589.56,
+      "confidence": 0.606,
+      "labels": []
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 10589.96,
+      "end": 10620.5,
+      "confidence": 0.478,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 11520.58,
+      "end": 11526.86,
+      "confidence": 0.552,
+      "labels": [
+        {
+          "name": "Speech",
+          "score": 0.47938281297683716
+        }
+      ]
+    },
+    {
+      "type": "loud_noise",
+      "start": 13043.8,
+      "end": 13045.3,
+      "confidence": 0.601,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 15404.46,
+      "end": 15405.96,
+      "confidence": 0.645,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 17216.08,
+      "end": 17217.68,
+      "confidence": 0.603,
+      "labels": []
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 19100.66,
+      "end": 19134.02,
+      "confidence": 0.48,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 20732.94,
+      "end": 20736.66,
+      "confidence": 0.541,
+      "labels": []
+    }
+  ],
+  "measuredAt": "2026-12-11T12:04:35.737Z"
+}

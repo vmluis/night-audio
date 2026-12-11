@@ -1,0 +1,117 @@
+{
+  "file": "test-audio/synthetic-3h.wav",
+  "container": "wav",
+  "durationSec": 10800,
+  "sizeBytes": 345600044,
+  "decodeMs": 1015.496834,
+  "externalDecodeMs": 0,
+  "gateMs": 22.010249999999814,
+  "mlMs": 445.6721249999998,
+  "totalMs": 1483.444792,
+  "wallMs": 1483.6898330000001,
+  "candidates": 6,
+  "inferences": 36,
+  "mlAudioSec": 142.44,
+  "discardedFraction": 0.9926888888888888,
+  "noiseFloorDb": -70.375,
+  "enterThresholdDb": -61.375,
+  "eventCount": 6,
+  "modelBytes": 16093603,
+  "runtimeBytes": 14848852,
+  "networkCalls": 0,
+  "peakRssBytes": 271925248,
+  "decodeInfo": {
+    "container": "wav",
+    "codec": "pcm_s16",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationSec": 10800,
+    "sizeBytes": 345600044,
+    "hardwareDecode": false
+  },
+  "options": {
+    "sampleRate": 16000,
+    "frameMs": 20,
+    "noisePercentile": 0.2,
+    "enterDeltaDb": 9,
+    "exitDeltaDb": 5,
+    "minActiveMs": 250,
+    "clickMaxMs": 400,
+    "crestRejectDb": 32,
+    "mergeGapMs": 700,
+    "preContextSec": 5,
+    "postContextSec": 5,
+    "maxCandidateSec": 120,
+    "minCandidateSec": 1,
+    "minConfidence": 0.45,
+    "mlWindowsPerCandidate": 6,
+    "energyOnly": false
+  },
+  "truth": {
+    "scenario": "night-3h",
+    "truthDetect": 6,
+    "truthIgnore": 5,
+    "truePositives": 6,
+    "falseNegatives": 0,
+    "falsePositives": 0,
+    "ignoreHits": 0,
+    "precision": 1,
+    "recall": 1,
+    "categoryAccuracy": 0.5,
+    "meanStartErrorSec": 0.1483333333335016
+  },
+  "events": [
+    {
+      "type": "abnormal_snoring",
+      "start": 1001.88,
+      "end": 1043.34,
+      "confidence": 0.475,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 2251.86,
+      "end": 2255.56,
+      "confidence": 0.524,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 3833.11,
+      "end": 3834.61,
+      "confidence": 0.603,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 6660.73,
+      "end": 6662.23,
+      "confidence": 0.643,
+      "labels": []
+    },
+    {
+      "type": "loud_noise",
+      "start": 8131.3,
+      "end": 8133.7,
+      "confidence": 0.662,
+      "labels": [
+        {
+          "name": "Rustle",
+          "score": 0.2272307276725769
+        },
+        {
+          "name": "Whoosh, swoosh, swish",
+          "score": 0.0824194848537445
+        }
+      ]
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 9484.84,
+      "end": 9518.4,
+      "confidence": 0.49,
+      "labels": []
+    }
+  ],
+  "measuredAt": "2026-12-11T12:04:32.277Z"
+}

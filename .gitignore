@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+.DS_Store
+test-audio/*.wav
+test-audio/*.m4a
+test-audio/*.mp3
+public/models/**/*.onnx
+public/wasm/**/*.wasm
+*.log
+.vite

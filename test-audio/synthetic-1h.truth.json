@@ -1,0 +1,112 @@
+{
+  "format": "snorec-synthetic-truth@1",
+  "scenario": "night-1h",
+  "profile": "mixed",
+  "seed": 94420994,
+  "sampleRate": 16000,
+  "channels": 1,
+  "durationSec": 3600,
+  "audioFile": "synthetic-1h.wav",
+  "counts": {
+    "total": 13,
+    "detect": 8,
+    "ignore": 5
+  },
+  "events": [
+    {
+      "type": "other",
+      "start": 120,
+      "end": 120.012,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 300,
+      "end": 332,
+      "kind": "snore",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 450.2,
+      "end": 450.26,
+      "kind": "glitch",
+      "expected": "ignore",
+      "note": "sub-100 ms glitch"
+    },
+    {
+      "type": "loud_noise",
+      "start": 601,
+      "end": 601.4,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 900,
+      "end": 905.5,
+      "kind": "speech-like",
+      "expected": "detect",
+      "note": "speech proxy, no words"
+    },
+    {
+      "type": "loud_noise",
+      "start": 1500.5,
+      "end": 1500.95,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 1800.4,
+      "end": 1800.415,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 2100,
+      "end": 2106,
+      "kind": "speech-like",
+      "expected": "detect",
+      "note": "speech proxy, no words"
+    },
+    {
+      "type": "cough",
+      "start": 2400.3,
+      "end": 2400.95,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "abnormal_snoring",
+      "start": 2700,
+      "end": 2744,
+      "kind": "snore",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 2900.1,
+      "end": 2900.145,
+      "kind": "glitch",
+      "expected": "ignore",
+      "note": "sub-100 ms glitch"
+    },
+    {
+      "type": "other",
+      "start": 3200,
+      "end": 3202,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 3300,
+      "end": 3300.01,
+      "kind": "click",
+      "expected": "ignore"
+    }
+  ]
+}

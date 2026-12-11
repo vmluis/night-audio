@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>SnoRec — browser benchmark</title>
+    <style>
+      body { font: 14px/1.5 ui-monospace, monospace; margin: 24px; background: #0b0e12; color: #e6e1d5; }
+      h1 { font-size: 16px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+      input, button { font: inherit; }
+      #out { white-space: pre-wrap; margin-top: 16px; }
+      #bar { height: 6px; background: #1c232c; width: 480px; }
+      #bar > i { display: block; height: 100%; width: 0; background: #f2a33c; }
+      .muted { color: #7e858e; }
+    </style>
+  </head>
+  <body>
+    <h1>Browser analysis benchmark</h1>
+    <p class="muted">
+      Runs the real worker (decode → energy gate → YAMNet) in this tab. No service worker in dev.
+    </p>
+    <input id="file" type="file" accept="audio/*,.m4a,.wav,.mp3" />
+    <button id="run" disabled>Run</button>
+    <button id="cancel" disabled>Cancel</button>
+    <div id="bar"><i></i></div>
+    <pre id="out"></pre>
+    <script type="module" src="/src/bench/main.ts"></script>
+  </body>
+</html>

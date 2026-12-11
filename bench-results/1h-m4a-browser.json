@@ -1,0 +1,32 @@
+{
+  "file": "synthetic-1h.m4a",
+  "sizeBytes": 22719015,
+  "container": "m4a",
+  "codec": "mp4a.40.2",
+  "hardwareDecode": true,
+  "sampleRate": 16000,
+  "channels": 1,
+  "durationSec": 3600.064,
+  "decodeMs": 1897.300000011921,
+  "gateMs": 3.800000011920929,
+  "mlMs": 597.1999999880791,
+  "totalMs": 2499.599999964237,
+  "wallSec": 2.577,
+  "mediaOpenSec": 0.07769999998807907,
+  "decodeRealtime": 1897.4669266733677,
+  "candidates": 8,
+  "inferences": 48,
+  "mlAudioSec": 172.73600000000002,
+  "discardedFraction": 0.9755915450391993,
+  "events": 8,
+  "noiseFloorDb": -70.125,
+  "eventTypes": {
+    "abnormal_snoring": 2,
+    "loud_noise": 6
+  },
+  "phaseSeen": "done",
+  "wallSecIncludingUpload": 3.031,
+  "peakBrowserRssBytes": 1066614784,
+  "measuredAt": "2026-12-11T11:49:20.015Z",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+}

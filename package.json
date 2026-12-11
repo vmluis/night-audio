@@ -1,0 +1,41 @@
+{
+  "name": "snorec",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline-first PWA that finds the interesting moments in long overnight audio recordings, entirely on-device.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "tsx scripts/benchmark/cli.ts",
+    "generate:audio": "tsx scripts/generate-audio.ts",
+    "fetch:models": "tsx scripts/fetch-models.ts",
+    "verify": "npm run typecheck && npm run test && npm run build",
+    "benchmark:browser": "tsx scripts/benchmark/browser.ts",
+    "benchmark:node": "tsx scripts/benchmark/cli.ts",
+    "test:pwa": "tsx scripts/e2e/pwa-check.ts"
+  },
+  "dependencies": {
+    "mp4box": "^2.6.0",
+    "mpg123-decoder": "^1.0.3",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "happy-dom": "^21.0.4",
+    "puppeteer-core": "^26.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

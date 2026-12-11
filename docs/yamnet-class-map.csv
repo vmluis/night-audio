@@ -1,0 +1,93 @@
+index,mid,display_name,category,weight,notes
+0,/m/09x0r,Speech,possible_night_talk,1.0,primary speech cue
+1,/m/0ytgt,"Child speech, kid speaking",possible_night_talk,0.6,child voice
+2,/m/01h8n0,Conversation,possible_night_talk,1.4,two-party talking; highest-value cue for night talk
+3,/m/02qldy,"Narration, monologue",possible_night_talk,0.8,sustained monologue
+4,/m/0261r1,Babbling,possible_night_talk,0.4,babbling
+6,/m/07p6fty,Shout,possible_night_talk,0.3,shout
+9,/m/07sr1lc,Yell,possible_night_talk,0.3,yell
+10,/t/dd00135,Children shouting,possible_night_talk,0.3,children shouting
+11,/m/03qc9zr,Screaming,possible_night_talk,0.2,screaming (also distress cue)
+12,/m/02rtxlg,Whispering,possible_night_talk,1.1,whispering - bedroom-typical
+13,/m/01j3sz,Laughter,possible_night_talk,0.6,laughter
+15,/m/07r660_,Giggle,possible_night_talk,0.5,giggle
+18,/m/07rgt08,"Chuckle, chortle",possible_night_talk,0.4,chuckle
+19,/m/0463cq4,"Crying, sobbing",possible_night_talk,0.2,crying
+22,/m/07qw_06,"Wail, moan",possible_night_talk,0.5,wail/moan - overlaps snoring
+23,/m/07plz5l,Sigh,possible_night_talk,0.3,sigh
+24,/m/015lz1,Singing,possible_night_talk,0.3,singing
+27,/m/02bk07,Chant,possible_night_talk,0.2,chant
+33,/m/07s2xch,Groan,possible_night_talk,0.4,groan
+34,/m/07r4k75,Grunt,possible_night_talk,0.3,grunt
+36,/m/0lyf6,Breathing,abnormal_snoring,0.7,breathing
+37,/m/07mzm6,Wheeze,abnormal_snoring,1.4,wheeze - abnormal snoring / breathing
+38,/m/01d3sd,Snoring,abnormal_snoring,2.0,the only direct snoring class in AudioSet
+39,/m/07s0dtb,Gasp,abnormal_snoring,0.5,gasp
+40,/m/07pyy8b,Pant,abnormal_snoring,0.6,pant
+41,/m/07q0yl5,Snort,abnormal_snoring,0.8,snort
+42,/m/01b_21,Cough,cough,2.0,direct cough class
+43,/m/0dl9sf8,Throat clearing,cough,0.7,throat clearing
+44,/m/01hsr_,Sneeze,cough,0.6,sneeze
+45,/m/07ppn3j,Sniff,cough,0.3,sniff
+46,/m/06h7j,Run,other,0.0,run
+48,/m/07pbtc8,"Walk, footsteps",other,0.0,footsteps
+51,/m/0939n_,Gargling,abnormal_snoring,0.3,gargling
+54,/m/02p3nc,Hiccup,cough,0.2,hiccup
+57,/m/025_jnm,Finger snapping,other,0.0,finger snapping
+58,/m/0l15bq,Clapping,other,0.0,clapping
+59,/m/01jg02,"Heart sounds, heartbeat",loud_noise,0.2,heartbeat - contact/friction artifact on bed
+60,/m/01jg1z,Heart murmur,loud_noise,0.2,heart murmur
+61,/m/053hz1,Cheering,possible_night_talk,0.3,cheering
+63,/m/07rkbfh,Chatter,possible_night_talk,0.9,chatter
+64,/m/03qtwd,Crowd,possible_night_talk,0.6,crowd
+65,/m/07qfr4h,"Hubbub, speech noise, speech babble",possible_night_talk,0.8,speech babble
+68,/m/068hy,"Domestic animals, pets",other,0.0,domestic animals
+69,/m/0bt9lr,Dog,other,0.0,dog
+70,/m/05tny_,Bark,other,0.0,bark
+76,/m/01yrx,Cat,other,0.0,cat
+132,/m/04rlf,Music,other,-0.4,music: suppresses night_talk / snoring false positives
+348,/m/02dgv,Door,loud_noise,0.6,door
+352,/m/07rjzl8,Slam,loud_noise,1.2,slam - door
+353,/m/07r4wb8,Knock,loud_noise,0.8,knock
+354,/m/07qcpgn,Tap,loud_noise,0.5,tap
+355,/m/07q6cd_,Squeak,loud_noise,0.3,squeak
+373,/m/03v3yw,Keys jangling,loud_noise,0.4,keys jangling
+382,/m/07pp_mv,Alarm,loud_noise,0.3,alarm
+390,/m/03kmc9,Siren,loud_noise,0.2,siren
+420,/m/014zdl,Explosion,loud_noise,0.8,explosion
+421,/m/032s66,"Gunshot, gunfire",loud_noise,0.5,gunshot
+434,/m/07qs1cx,Crack,loud_noise,0.7,crack
+435,/m/039jq,Glass,loud_noise,0.6,glass
+437,/m/07rn7sz,Shatter,loud_noise,0.8,shatter
+453,/m/07rqsjt,"Whoosh, swoosh, swish",loud_noise,0.2,whoosh
+454,/m/07qnq_y,"Thump, thud",loud_noise,1.3,"thump/thud - body impact, bed frame"
+455,/m/07rrh0c,Thunk,loud_noise,1.0,thunk
+460,/m/07pws3f,Bang,loud_noise,1.5,bang
+461,/m/07ryjzk,"Slap, smack",loud_noise,0.9,slap/smack
+462,/m/07rdhzs,"Whack, thwack",loud_noise,0.9,whack
+463,/m/07pjjrj,"Smash, crash",loud_noise,1.1,smash/crash
+464,/m/07pc8lb,Breaking,loud_noise,1.1,breaking
+465,/m/07pqn27,Bouncing,loud_noise,0.5,bouncing
+472,/m/07plct2,Crushing,loud_noise,0.4,crushing
+473,/t/dd00112,"Crumpling, crinkling",loud_noise,0.3,crumpling
+475,/m/02fs_r,"Beep, bleep",loud_noise,0.2,beep
+480,/m/07qh7jl,Creak,loud_noise,0.4,creak
+481,/m/07qwyj0,Rustle,loud_noise,0.3,rustle
+483,/m/07qmpdm,Clatter,loud_noise,0.7,clatter
+487,/m/07phhsh,Rumble,loud_noise,0.3,rumble
+489,/m/07qfgpx,"Jingle, tinkle",loud_noise,0.3,jingle/tinkle
+494,/m/028v0c,Silence,other,-1.0,"silence: hard negative, suppresses everything"
+500,/t/dd00125,"Inside, small room",other,-0.3,"inside small room: bedroom prior, mild negative"
+501,/t/dd00126,"Inside, large room or hall",other,-0.2,inside large room
+503,/t/dd00128,"Outside, urban or manmade",other,-0.2,outside urban
+504,/t/dd00129,"Outside, rural or natural",other,-0.2,outside rural
+507,/m/096m7z,Noise,other,-0.1,generic noise
+508,/m/06_y0by,Environmental noise,other,-0.1,environmental noise
+509,/m/07rgkc5,Static,other,-0.1,static
+510,/m/06xkwv,Mains hum,other,-0.2,"mains hum (50/60Hz) - ignore, not an event"
+514,/m/0chx_,White noise,other,-0.1,white noise (fan/AC) - ignore
+515,/m/0cj0r,Pink noise,other,-0.1,pink noise
+516,/m/07p_0gm,Throbbing,loud_noise,0.2,throbbing
+517,/m/01jwx6,Vibration,loud_noise,0.2,vibration
+518,/m/07c52,Television,other,-0.1,television
+519,/m/06bz3,Radio,other,-0.1,radio

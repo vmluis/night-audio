@@ -1,0 +1,269 @@
+{
+  "format": "snorec-synthetic-truth@1",
+  "scenario": "dense-events",
+  "profile": "room-tone",
+  "seed": 94421005,
+  "sampleRate": 16000,
+  "channels": 1,
+  "durationSec": 600,
+  "audioFile": "synthetic-10min.wav",
+  "counts": {
+    "total": 36,
+    "detect": 30,
+    "ignore": 6
+  },
+  "events": [
+    {
+      "type": "loud_noise",
+      "start": 6.404,
+      "end": 6.966,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 17,
+      "end": 17.012,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "cough",
+      "start": 26.804,
+      "end": 27.755,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 46.066,
+      "end": 50.495,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 66.861,
+      "end": 69.083,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 85.55,
+      "end": 86.142,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 104.035,
+      "end": 104.772,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 117,
+      "end": 117.05,
+      "kind": "glitch",
+      "expected": "ignore"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 125.116,
+      "end": 127.595,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 144.669,
+      "end": 146.386,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 165.557,
+      "end": 166.061,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 183.993,
+      "end": 184.861,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 204.352,
+      "end": 207.504,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 217,
+      "end": 217.012,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "other",
+      "start": 224.253,
+      "end": 226.42,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 244.53,
+      "end": 245.106,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 265.472,
+      "end": 266.456,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 285.056,
+      "end": 287.9,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 305.434,
+      "end": 306.641,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 317,
+      "end": 317.05,
+      "kind": "glitch",
+      "expected": "ignore"
+    },
+    {
+      "type": "loud_noise",
+      "start": 325.097,
+      "end": 325.593,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 345.565,
+      "end": 346.339,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 364.266,
+      "end": 366.271,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 386.237,
+      "end": 388.08,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 406.9,
+      "end": 407.378,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 417,
+      "end": 417.012,
+      "kind": "click",
+      "expected": "ignore"
+    },
+    {
+      "type": "cough",
+      "start": 426.506,
+      "end": 427.208,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 444.71,
+      "end": 447.453,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 463.549,
+      "end": 464.82,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 485.047,
+      "end": 485.386,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 504.596,
+      "end": 505.505,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 517,
+      "end": 517.05,
+      "kind": "glitch",
+      "expected": "ignore"
+    },
+    {
+      "type": "possible_night_talk",
+      "start": 523.732,
+      "end": 527.131,
+      "kind": "speech-like",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 544.791,
+      "end": 546.004,
+      "kind": "rustle",
+      "expected": "detect"
+    },
+    {
+      "type": "loud_noise",
+      "start": 564.635,
+      "end": 565.083,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 585.592,
+      "end": 586.592,
+      "kind": "cough",
+      "expected": "detect"
+    }
+  ]
+}
