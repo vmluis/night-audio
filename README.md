@@ -143,6 +143,8 @@ precision, category agreement and timestamp error instead of just "it ran".
 
 ## License
 
-MIT for the code. YAMNet weights are Apache-2.0, ONNX Runtime is MIT, the mpg123
-decoder is LGPL-2.1 and the AudioSet class names are CC BY-SA 4.0; the notices
-ship with the app in `public/models/THIRD-PARTY-NOTICES.md`.
+The code is AGPL-3.0, so anyone who distributes it or runs it as a network
+service has to publish their changes under the same terms. YAMNet weights are
+Apache-2.0, ONNX Runtime is MIT, the mpg123 decoder is LGPL-2.1 and the AudioSet
+class names are CC BY-SA 4.0; the notices ship with the app in
+`public/models/THIRD-PARTY-NOTICES.md`.
