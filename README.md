@@ -10,6 +10,10 @@ play and share.
 requests and no upload.** Nothing leaves the phone: no account, no backend, no
 analytics, no cloud inference.
 
+[Live demo](https://vmluis.github.io/night-audio/) — pick **Analyse a one-minute
+sample** if you have no recording at hand. [Scripted demo](https://vmluis.github.io/night-audio/?demo=1)
+· [Benchmarks](docs/benchmarks.md) · [Tests](https://github.com/vmluis/night-audio/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="docs/screenshots/e2e-home.png" alt="Home screen" width="330">
   <img src="docs/screenshots/e2e-results.png" alt="Detected moments" width="330">

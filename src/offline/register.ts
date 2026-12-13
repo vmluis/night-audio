@@ -42,8 +42,9 @@ export async function registerServiceWorker(): Promise<RegistrationResult> {
   }
 
   try {
-    const registration = await navigator.serviceWorker.register("/sw.js", {
-      scope: "/",
+    const base = import.meta.env.BASE_URL;
+    const registration = await navigator.serviceWorker.register(`${base}sw.js`, {
+      scope: base,
       updateViaCache: "none",
     });
     registrationPromise = Promise.resolve(registration);

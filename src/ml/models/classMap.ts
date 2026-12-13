@@ -8,7 +8,7 @@ export interface ClassEntry {
   weight: number;
 }
 
-export const CLASS_MAP_URL = "/models/yamnet/v1/class-map.json";
+export const CLASS_MAP_URL = `${import.meta.env.BASE_URL}models/yamnet/v1/class-map.json`;
 
 export class ClassMap {
   private readonly byIndex = new Map<number, ClassEntry>();

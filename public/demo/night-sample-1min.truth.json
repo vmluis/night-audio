@@ -1,0 +1,63 @@
+{
+  "format": "snorec-synthetic-truth@1",
+  "scenario": "smoke",
+  "profile": "quiet-room",
+  "seed": 94420993,
+  "sampleRate": 16000,
+  "channels": 1,
+  "durationSec": 60,
+  "audioFile": "night-sample-1min.m4a",
+  "counts": {
+    "total": 6,
+    "detect": 3,
+    "ignore": 3
+  },
+  "events": [
+    {
+      "type": "loud_noise",
+      "start": 6,
+      "end": 6.35,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 14,
+      "end": 14.012,
+      "kind": "click",
+      "expected": "ignore",
+      "note": "single-sample-ish click"
+    },
+    {
+      "type": "loud_noise",
+      "start": 22,
+      "end": 22.5,
+      "kind": "bang",
+      "expected": "detect"
+    },
+    {
+      "type": "cough",
+      "start": 37,
+      "end": 37.75,
+      "kind": "cough",
+      "expected": "detect"
+    },
+    {
+      "type": "other",
+      "start": 47,
+      "end": 48.2,
+      "kind": "rustle",
+      "expected": "ignore",
+      "levelDb": 2,
+      "note": "deliberately sub-threshold rustle (+2 dB over the floor)"
+    },
+    {
+      "type": "other",
+      "start": 52,
+      "end": 57,
+      "kind": "silence-gap",
+      "expected": "ignore",
+      "note": "background cut"
+    }
+  ]
+}

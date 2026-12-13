@@ -55,6 +55,7 @@ const sw = self as unknown as {
 
 const scopeUrl = new URL(sw.location.href);
 const scopePath = scopeUrl.pathname.replace(/sw\.js$/, "");
+const SHELL_INDEX = `${scopePath}index.html`;
 
 function broadcast(message: unknown): void {
   sw.clients
@@ -153,13 +154,13 @@ function isImmutableAsset(url: URL): boolean {
 
 async function handleNavigation(request: Request): Promise<Response> {
   const cache = await caches.open(SHELL_CACHE);
-  const cached = await cache.match("/index.html");
+  const cached = await cache.match(SHELL_INDEX);
   if (cached) {
     // Refresh the shell in the background for the next visit, never blocking
     // the current one (and never failing when offline).
     void fetch(request)
       .then(async (response) => {
-        if (response.ok) await cache.put("/index.html", response.clone());
+        if (response.ok) await cache.put(SHELL_INDEX, response.clone());
       })
       .catch(() => {});
     return cached;

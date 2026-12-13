@@ -3,7 +3,8 @@ import react from "@vitejs/plugin-react";
 import { offlinePlugin } from "./scripts/vite-plugin-offline.ts";
 
 export default defineConfig({
-  base: "/",
+  // VITE_BASE allows serving the app from a subpath (GitHub Pages).
+  base: process.env.VITE_BASE ?? "/",
   plugins: [react(), offlinePlugin()],
   worker: { format: "es" },
   // Pre-bundle everything the worker and the benchmark page import, otherwise

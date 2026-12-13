@@ -1,6 +1,5 @@
 import {
   ASSETS_CACHE,
-  MANIFEST_URL,
   type AssetManifest,
   type AssetManifestEntry,
   type OfflineStatus,
@@ -23,7 +22,7 @@ interface PrepareOptions {
 }
 
 export async function fetchManifest(): Promise<AssetManifest> {
-  const response = await fetch(MANIFEST_URL, { cache: "no-cache" });
+  const response = await fetch(`${import.meta.env.BASE_URL}assets-manifest.json`, { cache: "no-cache" });
   if (!response.ok) {
     throw new Error(`Asset manifest unavailable (HTTP ${response.status})`);
   }

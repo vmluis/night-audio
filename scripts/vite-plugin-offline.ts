@@ -42,6 +42,8 @@ export function offlinePlugin(): Plugin {
       config = resolved;
     },
     async generateBundle(_options, bundle) {
+      const base = config.base.endsWith("/") ? config.base : `${config.base}/`;
+      const withBase = (url: string) => (base === "/" ? url : `${base}${url.slice(1)}`);
       const fromBundle = Object.keys(bundle)
         .filter((file) => !file.endsWith(".map"))
         .map((file) => "/" + file.split(sep).join("/"));
@@ -65,7 +67,7 @@ export function offlinePlugin(): Plugin {
           ...publicFiles.filter((url) => classify(url) === null && isPrecacheable(url)),
           "/assets-manifest.json",
         ]),
-      ].sort();
+      ].sort().map(withBase);
 
       const assets = assetUrls
         .sort()
@@ -73,7 +75,7 @@ export function offlinePlugin(): Plugin {
           const absolute = join(config.publicDir, url);
           const bytes = statSync(absolute).size;
           const kind = classify(url) as "model" | "wasm" | "data";
-          return { url, bytes, sha256: sha256(readFileSync(absolute)), kind };
+          return { url: withBase(url), bytes, sha256: sha256(readFileSync(absolute)), kind };
         });
 
       if (assets.length === 0) {
@@ -114,7 +116,7 @@ export function offlinePlugin(): Plugin {
           __BUILD_ID__: JSON.stringify(buildId),
           __PRECACHE__: JSON.stringify(shellUrls),
           __ASSETS_CACHE__: JSON.stringify(ASSETS_CACHE),
-          __ASSETS_MANIFEST__: JSON.stringify("/assets-manifest.json"),
+          __ASSETS_MANIFEST__: JSON.stringify(withBase("/assets-manifest.json")),
         },
       });
 

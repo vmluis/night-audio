@@ -7,8 +7,9 @@ export const YAMNET_WINDOW = 15360; // 0.96 s
 export const YAMNET_HOP = 7680; // 0.48 s
 export const YAMNET_CLASSES = 521;
 
-export const MODEL_URL = "/models/yamnet/v1/yamnet.onnx";
-export const ORT_WASM_PATH = "/wasm/ort/1.31.1/";
+const BASE = import.meta.env.BASE_URL;
+export const MODEL_URL = `${BASE}models/yamnet/v1/yamnet.onnx`;
+export const ORT_WASM_PATH = `${BASE}wasm/ort/1.31.1/`;
 
 let configured = false;
 type WasmPaths = string | { wasm?: string; mjs?: string };

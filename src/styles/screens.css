@@ -133,6 +133,24 @@
   color: var(--bone-50);
 }
 
+.home__sample {
+  margin: 10px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--bone-50);
+}
+
+.home__sample button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--amber);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
 .home__codec {
   margin: 0;
   padding-left: 11px;

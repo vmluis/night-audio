@@ -234,6 +234,22 @@ export function App() {
     [beginAnalysis],
   );
 
+  const requestSample = useCallback(async () => {
+    try {
+      const url = `${import.meta.env.BASE_URL}demo/night-sample-1min.m4a`;
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const blob = await response.blob();
+      await handlePickedFile(new File([blob], "night-sample-1min.m4a", { type: "audio/mp4" }));
+    } catch (error) {
+      setView({
+        kind: "error",
+        recording: null,
+        message: `The sample recording could not be loaded (${(error as Error).message}).`,
+      });
+    }
+  }, [handlePickedFile]);
+
   const requestFile = useCallback(() => {
     if (demo) {
       beginDemo(demo);
@@ -320,6 +336,7 @@ export function App() {
           demo={Boolean(demo)}
           onRetryOffline={offline.retry}
           onSelectRecording={requestFile}
+          onSelectSample={() => void requestSample()}
           pending={pending}
           onOpenPrevious={openPrevious}
           onAnalyzeAgain={analyzeAgain}

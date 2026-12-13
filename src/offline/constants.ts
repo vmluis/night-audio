@@ -10,7 +10,6 @@
 export const ASSETS_VERSION = "v1";
 export const ASSETS_CACHE = `snorec-assets-${ASSETS_VERSION}`;
 export const SHELL_CACHE_PREFIX = "snorec-shell-";
-export const MANIFEST_URL = "/assets-manifest.json";
 
 export interface AssetManifestEntry {
   url: string;

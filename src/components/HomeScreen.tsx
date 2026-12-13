@@ -21,6 +21,7 @@ interface HomeScreenProps {
   demo: boolean;
   onRetryOffline: () => void;
   onSelectRecording: () => void;
+  onSelectSample: () => void;
   pending: PendingChoice | null;
   onOpenPrevious: () => void;
   onAnalyzeAgain: () => void;
@@ -32,6 +33,7 @@ export function HomeScreen({
   demo,
   onRetryOffline,
   onSelectRecording,
+  onSelectSample,
   pending,
   onOpenPrevious,
   onAnalyzeAgain,
@@ -131,6 +133,13 @@ export function HomeScreen({
               <span className="mono">M4A · WAV · MP3 · MP4</span>
               <span className="mono home__formats-side">No upload</span>
             </div>
+
+            <p className="home__sample">
+              No recording at hand?{" "}
+              <button type="button" onClick={onSelectSample}>
+                Analyse a one-minute sample
+              </button>
+            </p>
 
             {!canDecodeM4a ? (
               <p className="home__codec">
